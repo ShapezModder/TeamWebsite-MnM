@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 
 <head>
@@ -6,7 +6,29 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
   <title>Dashboard - MnM</title>
   <link rel="icon" type="image/png" href="/logo.png">
-  <meta name="robots" content="noindex, nofollow">
+  <link rel="canonical" href="https://makersneedmore.com/dashboard">
+  <meta name="description" content="Manage your Makers Need More (MnM) member profile, teams, open-source contributions, and hackathon registrations.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://makersneedmore.com/dashboard#webpage",
+        "url": "https://makersneedmore.com/dashboard",
+        "name": "Dashboard - MnM",
+        "isPartOf": { "@id": "https://makersneedmore.com/#website" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://makersneedmore.com/" },
+          { "@type": "ListItem", "position": 2, "name": "Dashboard", "item": "https://makersneedmore.com/dashboard" }
+        ]
+      }
+    ]
+  }
+  </script>
   <link rel="preconnect" href="https://api.fontshare.com">
   <link href="https://api.fontshare.com/v2/css?f[]=clash-display@400,500,600,700&f[]=satoshi@400,500&f[]=commit-mono@400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
@@ -22,7 +44,7 @@
   </div>
 
   <header class="dashboard-header">
-    <div class="dash-logo">MnM <span class="lime-period">.</span></div>
+    <h1 class="dash-logo" style="margin:0;">MnM <span class="lime-period">.</span></h1>
     <button id="btn-logout" class="dash-logout-btn">
       <svg viewBox="0 0 24 24" width="20" height="20" fill="none" xmlns="http://www.w3.org/2000/svg">
         <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -274,7 +296,7 @@
       <span class="commit-mono modal-label" style="color: #ec4899;">// activity</span>
       <h3 class="modal-title" id="dyn-modal-title" style="margin-bottom: 16px;">Activity Title</h3>
       
-      <img id="dyn-modal-image" src="" style="width: 100%; border-radius: 12px; margin-bottom: 16px; display: none; object-fit: cover; max-height: 200px;">
+      <img id="dyn-modal-image" src="" alt="Competition cover image" style="width: 100%; border-radius: 12px; margin-bottom: 16px; display: none; object-fit: cover; max-height: 200px;">
       
       <div id="dyn-modal-details" style="color: var(--slate); line-height: 1.6; margin-bottom: 24px; font-size: 15px;">
         <!-- Text details injected here -->

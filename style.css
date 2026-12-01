@@ -6395,3 +6395,37 @@ body.competitions-page #furrow-cursor {
     opacity: 0 !important;
   }
 }
+.seo-breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-family: 'Commit Mono', monospace;
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  color: rgba(255, 255, 255, 0.56);
+  margin-bottom: 18px;
+}
+.seo-breadcrumb a {
+  color: rgba(255, 255, 255, 0.72);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+.seo-breadcrumb a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.seo-breadcrumb span[aria-hidden="true"] {
+  opacity: 0.45;
+}
+.seo-breadcrumb .crumb-current {
+  color: #ea281e;
+}
+@media (max-width: 640px) {
+  .seo-breadcrumb {
+    font-size: 11px;
+    gap: 6px;
+    margin-bottom: 14px;
+  }
+}

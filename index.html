@@ -9,10 +9,10 @@
   <link rel="canonical" href="https://makersneedmore.com/">
   <meta name="robots" content="index, follow">
   <meta name="description"
-    content="Makers Need More (MnM) is a global, student-driven community building and shipping open-source solutions at the speed of thought.">
+    content="Makers Need More (MnM) is a global, student-driven non-profit community building open-source software, running hackathons, and mentoring developers.">
   <meta property="og:title" content="MnM – Student-Driven Open Source Community | Makers Need More">
   <meta property="og:description"
-    content="Makers Need More (MnM) is a global, student-driven community building and shipping open-source solutions at the speed of thought.">
+    content="Makers Need More (MnM) is a global, student-driven non-profit community building open-source software, running hackathons, and mentoring developers.">
   <meta property="og:image" content="https://makersneedmore.com/logo.png">
   <meta property="og:url" content="https://makersneedmore.com/">
   <meta property="og:type" content="website">
@@ -20,7 +20,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="MnM – Student-Driven Open Source Community">
   <meta name="twitter:description"
-    content="Makers Need More (MnM) is a global, student-driven community building and shipping open-source solutions at the speed of thought.">
+    content="Makers Need More (MnM) is a global, student-driven non-profit community building open-source software, running hackathons, and mentoring developers.">
   <meta name="twitter:image" content="https://makersneedmore.com/logo.png">
   <script type="application/ld+json">
   {
@@ -57,7 +57,45 @@
         "name": "MnM – Student-Driven Open Source Community | Makers Need More",
         "isPartOf": { "@id": "https://makersneedmore.com/#website" },
         "about": { "@id": "https://makersneedmore.com/#organization" },
-        "description": "Makers Need More (MnM) is a global, student-driven community building and shipping open-source solutions at the speed of thought."
+        "description": "Makers Need More (MnM) is a global, student-driven non-profit community building open-source software, running hackathons, and mentoring developers."
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://makersneedmore.com/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is Makers Need More (MnM)?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Makers Need More (MnM) is a global, student-driven non-profit community where students learn by building real open-source software, participating in hackathons, and shipping production projects."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is Makers Need More free for students?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Everything MnM offers—including hackathons, technical workshops, open-source mentorship, and community programs—is 100% free with zero paywalls or hidden charges."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How can I participate in MnM hackathons or internships?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You can explore active hackathons like Catalyst, Morrow, and Orbix on the Competitions page, contribute to active open-source repositories, or apply as a Campus Ambassador or Open Source Intern on the Careers page."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does MnM build software for small businesses?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. MnM student engineering teams design, build, and deploy free modern websites and cloud infrastructure for underprivileged small businesses at zero cost."
+            }
+          }
+        ]
       }
     ]
   }
@@ -74,17 +112,17 @@
   <div id="cursor-outer"><span id="cursor-label"></span></div>
   <nav id="navbar" class="navbar-island">
     <div class="navbar-inner">
-      <a href="#" class="navbar-brand">
+      <a href="/" class="navbar-brand">
         <span class="navbar-logo">
           <img src="/logo.png" alt="MnM logo" class="navbar-logo-img">
         </span>
         <span class="navbar-brand-text">MnM</span>
       </a>
       <ul class="navbar-links" id="navbar-links">
-        <li><a href="competitions.html" class="nav-link" data-section="competitions">Competitions</a></li>
-        <li><a href="about.html" class="nav-link" data-section="about">About</a></li>
-        <li><a href="contribute.html" class="nav-link" data-section="contribute">Contribute</a></li>
-        <li><a href="careers.html" class="nav-link" data-section="careers">Careers</a></li>
+        <li><a href="/competitions" class="nav-link" data-section="competitions">Competitions</a></li>
+        <li><a href="/about" class="nav-link" data-section="about">About</a></li>
+        <li><a href="/contribute" class="nav-link" data-section="contribute">Contribute</a></li>
+        <li><a href="/careers" class="nav-link" data-section="careers">Careers</a></li>
       </ul>
       <div class="navbar-right">
         <a href="#login" class="navbar-cta magnetic">Login</a>
@@ -97,7 +135,7 @@
   <div class="comp-red-backdrop" id="comp-red-backdrop" style="display: none; transform: translateX(-100%);">
     <div class="comp-red-container">
       <header class="comp-red-header">
-        <a href="index.html" class="comp-red-brand">
+        <a href="/" class="comp-red-brand">
           <span class="navbar-logo" style="background:#000;">
             <img src="/logo.png" alt="MnM logo" class="navbar-logo-img">
           </span>
@@ -114,7 +152,7 @@
       <nav class="comp-red-nav">
         <ul class="comp-red-list" id="comp-red-list">
           <li class="comp-red-item">
-            <a href="morrow.html" class="comp-red-link" data-video="video-morrow">
+            <a href="/morrow" class="comp-red-link" data-video="video-morrow">
               <span class="comp-arrow-box">
                 <svg viewBox="0 0 101 57" aria-hidden="true">
                   <path
@@ -126,7 +164,7 @@
             </a>
           </li>
           <li class="comp-red-item">
-            <a href="catalyst.html" class="comp-red-link" data-video="video-catalyst">
+            <a href="/catalyst" class="comp-red-link" data-video="video-catalyst">
               <span class="comp-arrow-box">
                 <svg viewBox="0 0 101 57" aria-hidden="true">
                   <path
@@ -138,7 +176,7 @@
             </a>
           </li>
           <li class="comp-red-item">
-            <a href="orbix.html" class="comp-red-link" data-video="video-orbix">
+            <a href="/orbix" class="comp-red-link" data-video="video-orbix">
               <span class="comp-arrow-box">
                 <svg viewBox="0 0 101 57" aria-hidden="true">
                   <path
@@ -194,7 +232,7 @@
             and shipping before you're ready.
           </p>
           <div class="hero-cta-row">
-            <a href="contribute.html" class="btn-pill magnetic" id="hero-cta"
+            <a href="/contribute" class="btn-pill magnetic" id="hero-cta"
               style="display: inline-flex; justify-content: center; align-items: center; text-align: center; text-decoration: none;">Contribute</a>
           </div>
         </div>
@@ -314,22 +352,22 @@
           <div class="soc-gallery-slider-wrap">
             <div class="soc-gallery-track" id="soc-gallery-track">
               <div class="soc-gallery-card">
-                <img src="/events/event-1.jpg" alt="MnM Campus Outreach" class="soc-gallery-img" loading="lazy">
+                <img src="/events/event-1.jpg" alt="MnM Campus Outreach — Student technical camp session 1" class="soc-gallery-img" loading="lazy">
               </div>
               <div class="soc-gallery-card">
-                <img src="/events/event-2.jpg" alt="MnM Campus Outreach" class="soc-gallery-img" loading="lazy">
+                <img src="/events/event-2.jpg" alt="MnM Campus Outreach — Student coding bootcamp session 2" class="soc-gallery-img" loading="lazy">
               </div>
               <div class="soc-gallery-card">
-                <img src="/events/event-3.jpg" alt="MnM Campus Outreach" class="soc-gallery-img" loading="lazy">
+                <img src="/events/event-3.jpg" alt="MnM Campus Outreach — Student mentorship workshop 3" class="soc-gallery-img" loading="lazy">
               </div>
               <div class="soc-gallery-card">
-                <img src="/events/event-4.jpg" alt="MnM Campus Outreach" class="soc-gallery-img" loading="lazy">
+                <img src="/events/event-4.jpg" alt="MnM Campus Outreach — University developer seminar 4" class="soc-gallery-img" loading="lazy">
               </div>
               <div class="soc-gallery-card">
-                <img src="/events/event-5.jpg" alt="MnM Campus Outreach" class="soc-gallery-img" loading="lazy">
+                <img src="/events/event-5.jpg" alt="MnM Campus Outreach — Open source collaboration session 5" class="soc-gallery-img" loading="lazy">
               </div>
               <div class="soc-gallery-card">
-                <img src="/events/event-6.jpg" alt="MnM Campus Outreach" class="soc-gallery-img" loading="lazy">
+                <img src="/events/event-6.jpg" alt="MnM Campus Outreach — Campus builder showcase 6" class="soc-gallery-img" loading="lazy">
               </div>
             </div>
           </div>
@@ -457,9 +495,9 @@
           </div>
         </div>
         <div class="soc-actions-row">
-          <a href="careers.html" class="soc-btn-primary">Apply for Internships & Careers →</a>
-          <a href="competitions.html" class="soc-btn-secondary" data-section="competitions">Explore Competitions</a>
-          <a href="contribute.html" class="soc-btn-secondary">Contribute to Open Source</a>
+          <a href="/careers" class="soc-btn-primary">Apply for Internships & Careers →</a>
+          <a href="/competitions" class="soc-btn-secondary" data-section="competitions">Explore Competitions</a>
+          <a href="/contribute" class="soc-btn-secondary">Contribute to Open Source</a>
           <a href="mailto:admin@makersneedmore.com" class="soc-btn-secondary">Contact: admin@makersneedmore.com</a>
         </div>
       </div>
@@ -590,28 +628,35 @@
               <span class="red-footer-col-title">Explore</span>
               <div class="red-footer-btn-list">
                 <a href="/" class="red-footer-btn">Home</a>
-                <a href="about.html" class="red-footer-btn">About</a>
-                <a href="founders.html" class="red-footer-btn">Founders</a>
-                <a href="competitions.html" class="red-footer-btn">Competitions</a>
-                <a href="contribute.html" class="red-footer-btn">Contribute</a>
-                <a href="careers.html" class="red-footer-btn">Careers</a>
-                <a href="sponsors.html" class="red-footer-btn">Sponsors</a>
+                <a href="/about" class="red-footer-btn">About</a>
+                <a href="/founders" class="red-footer-btn">Founders</a>
+                <a href="/competitions" class="red-footer-btn">Competitions</a>
+                <a href="/contribute" class="red-footer-btn">Contribute</a>
+                <a href="/careers" class="red-footer-btn">Careers</a>
+                <a href="/sponsors" class="red-footer-btn">Sponsors</a>
               </div>
             </div>
             <div class="red-footer-col">
               <span class="red-footer-col-title">Events</span>
               <div class="red-footer-btn-list">
-                <a href="catalyst.html" class="red-footer-btn">Catalyst</a>
-                <a href="morrow.html" class="red-footer-btn">Morrow</a>
-                <a href="orbix.html" class="red-footer-btn">Orbix</a>
-                <a href="manitya.html" class="red-footer-btn">Manitya</a>
+                <a href="/catalyst" class="red-footer-btn">Catalyst</a>
+                <a href="/morrow" class="red-footer-btn">Morrow</a>
+                <a href="/orbix" class="red-footer-btn">Orbix</a>
+                <a href="/manitya" class="red-footer-btn">Manitya</a>
               </div>
             </div>
             <div class="red-footer-col">
               <span class="red-footer-col-title">Community</span>
               <div class="red-footer-btn-list">
                 <a href="/communitycatalouge" class="red-footer-btn">Community Catalogue</a>
-                <a href="eternaluniversity.html" class="red-footer-btn">Eternal University</a>
+                <a href="/eternaluniversity" class="red-footer-btn">Eternal University</a>
+                <a href="/verifycertificate" class="red-footer-btn">Verify Certificate</a>
+                <a href="/verifycatalyst" class="red-footer-btn">Verify Catalyst</a>
+                <a href="/confirmcatalyst" class="red-footer-btn">Confirm Catalyst</a>
+                <a href="/catalystassistance" class="red-footer-btn">Catalyst Assistant</a>
+                <a href="/orbixclaim" class="red-footer-btn">Orbix Credit Claim</a>
+                <a href="/round2morrow" class="red-footer-btn">Morrow Round 2</a>
+                <a href="/idcard" class="red-footer-btn">Digital ID</a>
               </div>
             </div>
             <div class="red-footer-col">

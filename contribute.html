@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 
 <head>
@@ -6,31 +6,63 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Contribute – MnM | Open Source Contributions &amp; Leaderboard</title>
   <link rel="icon" type="image/png" href="/logo.png">
-  <link rel="canonical" href="https://makersneedmore.com/contribute.html">
+  <link rel="canonical" href="https://makersneedmore.com/contribute">
   <meta name="robots" content="index, follow">
   <meta name="description"
-    content="Contribute to MnM open-source repositories, earn points, and climb the leaderboard automatically.">
+    content="Contribute to MnM open-source projects like StreetIQ, Kavach, ANTAR, CargoProof, and ResQNet, earn points, and join as a student intern.">
   <meta property="og:title" content="Contribute – MnM | Open Source Contributions & Leaderboard">
   <meta property="og:description"
-    content="Contribute to MnM open-source repositories, earn points, and climb the leaderboard automatically.">
+    content="Contribute to MnM open-source projects like StreetIQ, Kavach, ANTAR, CargoProof, and ResQNet, earn points, and join as a student intern.">
   <meta property="og:image" content="https://makersneedmore.com/logo.png">
-  <meta property="og:url" content="https://makersneedmore.com/contribute.html">
+  <meta property="og:url" content="https://makersneedmore.com/contribute">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="MnM – Makers Need More">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Contribute – MnM | Open Source Contributions & Leaderboard">
   <meta name="twitter:description"
-    content="Contribute to MnM open-source repositories, earn points, and climb the leaderboard automatically.">
+    content="Contribute to MnM open-source projects like StreetIQ, Kavach, ANTAR, CargoProof, and ResQNet, earn points, and join as a student intern.">
   <meta name="twitter:image" content="https://makersneedmore.com/logo.png">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "WebPage",
-    "@id": "https://makersneedmore.com/contribute.html#webpage",
-    "url": "https://makersneedmore.com/contribute.html",
-    "name": "Contribute – MnM | Open Source Contributions & Leaderboard",
-    "isPartOf": { "@id": "https://makersneedmore.com/#website" },
-    "description": "Contribute to MnM open-source repositories, earn points, and climb the leaderboard automatically."
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://makersneedmore.com/contribute#webpage",
+        "url": "https://makersneedmore.com/contribute",
+        "name": "Contribute – MnM | Open Source Contributions & Leaderboard",
+        "isPartOf": { "@id": "https://makersneedmore.com/#website" },
+        "description": "Contribute to MnM open-source projects like StreetIQ, Kavach, ANTAR, CargoProof, and ResQNet, earn points, and join as a student intern."
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://makersneedmore.com/" },
+          { "@type": "ListItem", "position": 2, "name": "Contribute", "item": "https://makersneedmore.com/contribute" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How do I start contributing to MnM open-source repositories?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Explore active repositories like StreetIQ, Kavach, ANTAR, CargoProof, ResQNet, Honeypot Orchestrator, Emergency E-Card, RescueGrid AI, FarmOptima, and MorrowMesh, fork the repository on GitHub, submit a Pull Request, and submit your fork in the MnM Dashboard or email admin@makersneedmore.com."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What do contributors receive?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Accepted interns and contributors earn a verifiable joining letter, digital MnM ID card, leaderboard points, and hands-on production engineering experience."
+            }
+          }
+        ]
+      }
+    ]
   }
   </script>
   <link rel="preconnect" href="https://api.fontshare.com">
@@ -45,17 +77,17 @@
   <div id="cursor-outer"><span id="cursor-label"></span></div>
   <nav id="navbar" class="navbar-island">
     <div class="navbar-inner">
-      <a href="index.html" class="navbar-brand">
+      <a href="/" class="navbar-brand">
         <span class="navbar-logo">
           <img src="/logo.png" alt="MnM logo" class="navbar-logo-img">
         </span>
         <span class="navbar-brand-text">MnM</span>
       </a>
       <ul class="navbar-links" id="navbar-links">
-        <li><a href="competitions.html" class="nav-link" data-section="competitions">Competitions</a></li>
-        <li><a href="about.html" class="nav-link" data-section="about">About</a></li>
-        <li><a href="contribute.html" class="nav-link active" data-section="contribute">Contribute</a></li>
-        <li><a href="careers.html" class="nav-link" data-section="careers">Careers</a></li>
+        <li><a href="/competitions" class="nav-link" data-section="competitions">Competitions</a></li>
+        <li><a href="/about" class="nav-link" data-section="about">About</a></li>
+        <li><a href="/contribute" class="nav-link active" data-section="contribute">Contribute</a></li>
+        <li><a href="/careers" class="nav-link" data-section="careers">Careers</a></li>
       </ul>
       <div class="navbar-right">
         <a href="#login" class="navbar-cta magnetic">Login</a>
@@ -71,6 +103,11 @@
       <div class="hero-grain"></div>
       <div class="container contrib-hero-container">
         <div class="contrib-text-content">
+          <nav aria-label="Breadcrumb" class="seo-breadcrumb">
+            <a href="/">Home</a>
+            <span aria-hidden="true">/</span>
+            <span class="crumb-current" aria-current="page">Contribute</span>
+          </nav>
           <h1 class="contrib-page-heading contrib-fade-in">
             <span class="hero-line">build with us.</span>
             <span class="hero-line">learn & grow.</span>
@@ -1236,28 +1273,35 @@
               <span class="red-footer-col-title">Explore</span>
               <div class="red-footer-btn-list">
                 <a href="/" class="red-footer-btn">Home</a>
-                <a href="about.html" class="red-footer-btn">About</a>
-                <a href="founders.html" class="red-footer-btn">Founders</a>
-                <a href="competitions.html" class="red-footer-btn">Competitions</a>
-                <a href="contribute.html" class="red-footer-btn">Contribute</a>
-                <a href="careers.html" class="red-footer-btn">Careers</a>
-                <a href="sponsors.html" class="red-footer-btn">Sponsors</a>
+                <a href="/about" class="red-footer-btn">About</a>
+                <a href="/founders" class="red-footer-btn">Founders</a>
+                <a href="/competitions" class="red-footer-btn">Competitions</a>
+                <a href="/contribute" class="red-footer-btn">Contribute</a>
+                <a href="/careers" class="red-footer-btn">Careers</a>
+                <a href="/sponsors" class="red-footer-btn">Sponsors</a>
               </div>
             </div>
             <div class="red-footer-col">
               <span class="red-footer-col-title">Events</span>
               <div class="red-footer-btn-list">
-                <a href="catalyst.html" class="red-footer-btn">Catalyst</a>
-                <a href="morrow.html" class="red-footer-btn">Morrow</a>
-                <a href="orbix.html" class="red-footer-btn">Orbix</a>
-                <a href="manitya.html" class="red-footer-btn">Manitya</a>
+                <a href="/catalyst" class="red-footer-btn">Catalyst</a>
+                <a href="/morrow" class="red-footer-btn">Morrow</a>
+                <a href="/orbix" class="red-footer-btn">Orbix</a>
+                <a href="/manitya" class="red-footer-btn">Manitya</a>
               </div>
             </div>
             <div class="red-footer-col">
               <span class="red-footer-col-title">Community</span>
               <div class="red-footer-btn-list">
                 <a href="/communitycatalouge" class="red-footer-btn">Community Catalogue</a>
-                <a href="eternaluniversity.html" class="red-footer-btn">Eternal University</a>
+                <a href="/eternaluniversity" class="red-footer-btn">Eternal University</a>
+                <a href="/verifycertificate" class="red-footer-btn">Verify Certificate</a>
+                <a href="/verifycatalyst" class="red-footer-btn">Verify Catalyst</a>
+                <a href="/confirmcatalyst" class="red-footer-btn">Confirm Catalyst</a>
+                <a href="/catalystassistance" class="red-footer-btn">Catalyst Assistant</a>
+                <a href="/orbixclaim" class="red-footer-btn">Orbix Credit Claim</a>
+                <a href="/round2morrow" class="red-footer-btn">Morrow Round 2</a>
+                <a href="/idcard" class="red-footer-btn">Digital ID</a>
               </div>
             </div>
             <div class="red-footer-col">

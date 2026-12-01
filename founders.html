@@ -1,12 +1,68 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Founders — Makers Need More (MnM)</title>
   <link rel="icon" type="image/png" href="/logo.png">
-  <link rel="canonical" href="https://makersneedmore.com/founders.html">
-  <meta name="description" content="Meet the founders of Makers Need More (MnM) — Aditya Verma & Manika Kutiyal.">
+  <link rel="canonical" href="https://makersneedmore.com/founders">
+  <meta name="robots" content="index, follow">
+  <meta name="description" content="Meet the founders of Makers Need More (MnM): Aditya Verma (CTO) and Manika Kutiyal (COO), empowering student open-source builders worldwide.">
+  <meta property="og:title" content="Founders — Makers Need More (MnM)">
+  <meta property="og:description" content="Meet the founders of Makers Need More (MnM): Aditya Verma (CTO) and Manika Kutiyal (COO), empowering student open-source builders worldwide.">
+  <meta property="og:image" content="https://makersneedmore.com/founders.jpg">
+  <meta property="og:url" content="https://makersneedmore.com/founders">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="MnM – Makers Need More">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Founders — Makers Need More (MnM)">
+  <meta name="twitter:description" content="Meet the founders of Makers Need More (MnM): Aditya Verma (CTO) and Manika Kutiyal (COO), empowering student open-source builders worldwide.">
+  <meta name="twitter:image" content="https://makersneedmore.com/founders.jpg">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://makersneedmore.com/founders#webpage",
+        "url": "https://makersneedmore.com/founders",
+        "name": "Founders — Makers Need More (MnM)",
+        "isPartOf": { "@id": "https://makersneedmore.com/#website" },
+        "about": { "@id": "https://makersneedmore.com/#organization" },
+        "description": "Meet the founders of Makers Need More (MnM): Aditya Verma (CTO) and Manika Kutiyal (COO), empowering student open-source builders worldwide."
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://makersneedmore.com/" },
+          { "@type": "ListItem", "position": 2, "name": "About", "item": "https://makersneedmore.com/about" },
+          { "@type": "ListItem", "position": 3, "name": "Founders", "item": "https://makersneedmore.com/founders" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Who founded Makers Need More (MnM)?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Makers Need More (MnM) was co-founded by Manika Kutiyal (Founder and COO) and Aditya Verma (Founder and CTO) to connect student developers with open-source engineering and real-world projects."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What do the founders oversee at MnM?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Manika Kutiyal oversees hiring, university partnerships, campus collaborations, and community programs, while Aditya Verma leads software architecture, systems engineering, and open-source infrastructure."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
   <link rel="preconnect" href="https://api.fontshare.com">
   <link href="https://api.fontshare.com/v2/css?f[]=clash-display@500,600,700&f[]=satoshi@400,500,600,700&f[]=commit-mono@400,500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
@@ -23,10 +79,10 @@
         <span class="navbar-brand-text">MnM</span>
       </a>
       <ul class="navbar-links" id="navbar-links">
-        <li><a href="competitions.html" class="nav-link" data-section="competitions">Competitions</a></li>
-        <li><a href="about.html" class="nav-link" data-section="about">About</a></li>
-        <li><a href="contribute.html" class="nav-link" data-section="contribute">Contribute</a></li>
-        <li><a href="careers.html" class="nav-link" data-section="careers">Careers</a></li>
+        <li><a href="/competitions" class="nav-link" data-section="competitions">Competitions</a></li>
+        <li><a href="/about" class="nav-link" data-section="about">About</a></li>
+        <li><a href="/contribute" class="nav-link" data-section="contribute">Contribute</a></li>
+        <li><a href="/careers" class="nav-link" data-section="careers">Careers</a></li>
       </ul>
       <div class="navbar-right">
         <a href="#login" class="navbar-cta magnetic">Login</a>
@@ -39,6 +95,13 @@
   <main class="founders-page-wrap">
     <div class="founders-container">
       <header class="founders-header">
+        <nav aria-label="Breadcrumb" class="seo-breadcrumb">
+          <a href="/">Home</a>
+          <span aria-hidden="true">/</span>
+          <a href="/about">About</a>
+          <span aria-hidden="true">/</span>
+          <span class="crumb-current" aria-current="page">Founders</span>
+        </nav>
         <h1 class="founders-headline">The Minds Behind <span>Makers Need More</span>.</h1>
         <p class="founders-intro">Makers Need More was founded by Aditya Verma and Manika Kutiyal to bridge the gap between student talent, open source, and production engineering — helping developers learn by shipping and businesses grow through collaboration.</p>
       </header>
@@ -121,28 +184,35 @@
               <span class="red-footer-col-title">Explore</span>
               <div class="red-footer-btn-list">
                 <a href="/" class="red-footer-btn">Home</a>
-                <a href="about.html" class="red-footer-btn">About</a>
-                <a href="founders.html" class="red-footer-btn">Founders</a>
-                <a href="competitions.html" class="red-footer-btn">Competitions</a>
-                <a href="contribute.html" class="red-footer-btn">Contribute</a>
-                <a href="careers.html" class="red-footer-btn">Careers</a>
-                <a href="sponsors.html" class="red-footer-btn">Sponsors</a>
+                <a href="/about" class="red-footer-btn">About</a>
+                <a href="/founders" class="red-footer-btn">Founders</a>
+                <a href="/competitions" class="red-footer-btn">Competitions</a>
+                <a href="/contribute" class="red-footer-btn">Contribute</a>
+                <a href="/careers" class="red-footer-btn">Careers</a>
+                <a href="/sponsors" class="red-footer-btn">Sponsors</a>
               </div>
             </div>
             <div class="red-footer-col">
               <span class="red-footer-col-title">Events</span>
               <div class="red-footer-btn-list">
-                <a href="catalyst.html" class="red-footer-btn">Catalyst</a>
-                <a href="morrow.html" class="red-footer-btn">Morrow</a>
-                <a href="orbix.html" class="red-footer-btn">Orbix</a>
-                <a href="manitya.html" class="red-footer-btn">Manitya</a>
+                <a href="/catalyst" class="red-footer-btn">Catalyst</a>
+                <a href="/morrow" class="red-footer-btn">Morrow</a>
+                <a href="/orbix" class="red-footer-btn">Orbix</a>
+                <a href="/manitya" class="red-footer-btn">Manitya</a>
               </div>
             </div>
             <div class="red-footer-col">
               <span class="red-footer-col-title">Community</span>
               <div class="red-footer-btn-list">
                 <a href="/communitycatalouge" class="red-footer-btn">Community Catalogue</a>
-                <a href="eternaluniversity.html" class="red-footer-btn">Eternal University</a>
+                <a href="/eternaluniversity" class="red-footer-btn">Eternal University</a>
+                <a href="/verifycertificate" class="red-footer-btn">Verify Certificate</a>
+                <a href="/verifycatalyst" class="red-footer-btn">Verify Catalyst</a>
+                <a href="/confirmcatalyst" class="red-footer-btn">Confirm Catalyst</a>
+                <a href="/catalystassistance" class="red-footer-btn">Catalyst Assistant</a>
+                <a href="/orbixclaim" class="red-footer-btn">Orbix Credit Claim</a>
+                <a href="/round2morrow" class="red-footer-btn">Morrow Round 2</a>
+                <a href="/idcard" class="red-footer-btn">Digital ID</a>
               </div>
             </div>
             <div class="red-footer-col">

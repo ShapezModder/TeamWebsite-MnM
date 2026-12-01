@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>404 – Page Not Found | Makers Need More (MnM)</title>
+  <link rel="icon" type="image/png" href="/logo.png">
+  <meta name="description" content="The requested page could not be found on Makers Need More (MnM). Explore our open-source hackathons, community programs, and resources.">
+  <link rel="preconnect" href="https://api.fontshare.com">
+  <link href="https://api.fontshare.com/v2/css?f[]=clash-display@500,600,700&f[]=satoshi@400,500,700&f[]=commit-mono@400&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #050505;
+      color: #f4f4f2;
+      font-family: 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .nf-card {
+      width: 100%;
+      max-width: 620px;
+      padding: 48px 36px;
+      background: rgba(255, 255, 255, 0.02);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 24px;
+      text-align: center;
+    }
+    .nf-code {
+      font-family: 'Commit Mono', monospace;
+      font-size: 13px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #ea281e;
+      margin-bottom: 16px;
+      display: block;
+    }
+    h1 {
+      font-family: 'Clash Display', sans-serif;
+      font-size: clamp(2.2rem, 6vw, 3.4rem);
+      font-weight: 600;
+      line-height: 1.1;
+      margin-bottom: 14px;
+    }
+    p {
+      color: rgba(244, 244, 242, 0.68);
+      font-size: 1rem;
+      line-height: 1.6;
+      margin-bottom: 28px;
+    }
+    .nf-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+    }
+    .nf-btn {
+      display: inline-flex;
+      align-items: center;
+      padding: 10px 20px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 600;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      color: #f4f4f2;
+      transition: border-color 0.2s, background 0.2s;
+    }
+    .nf-btn.primary {
+      background: #ea281e;
+      border-color: #ea281e;
+      color: #ffffff;
+    }
+    .nf-btn:hover {
+      border-color: rgba(255, 255, 255, 0.4);
+    }
+  </style>
+</head>
+<body>
+  <main class="nf-card">
+    <span class="nf-code">// error 404</span>
+    <h1>Page Not Found.</h1>
+    <p>The URL you requested has moved or does not exist on Makers Need More (MnM). Use the links below to explore our active programs and community portals.</p>
+    <nav class="nf-links" aria-label="Recovery navigation">
+      <a href="/" class="nf-btn primary">Back to Home</a>
+      <a href="/competitions" class="nf-btn">Competitions</a>
+      <a href="/catalyst" class="nf-btn">Catalyst</a>
+      <a href="/contribute" class="nf-btn">Contribute</a>
+      <a href="/about" class="nf-btn">About MnM</a>
+    </nav>
+  </main>
+</body>
+</html>

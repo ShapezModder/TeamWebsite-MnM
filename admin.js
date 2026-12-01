@@ -33,7 +33,7 @@ onAuthStateChanged(auth, async (user) => {
         <div style="text-align: center;">
           <h2 style="color: red;">Unauthorized Access</h2>
           <p>You are logged in as ${user.email}, which is not an admin.</p>
-          <a href="/dashboard.html" style="color: #0d6efd; text-decoration: underline;">Go back to Dashboard</a>
+          <a href="/dashboard" style="color: #0d6efd; text-decoration: underline;">Go back to Dashboard</a>
         </div>
       `;
     }
@@ -42,7 +42,7 @@ onAuthStateChanged(auth, async (user) => {
       <div style="text-align: center;">
         <h2 style="color: red;">Not Logged In</h2>
         <p>You must be logged in as an admin to view this page.</p>
-        <a href="/index.html" style="color: #0d6efd; text-decoration: underline;">Go to Home to Login</a>
+        <a href="/" style="color: #0d6efd; text-decoration: underline;">Go to Home to Login</a>
       </div>
     `;
   }
@@ -50,7 +50,7 @@ onAuthStateChanged(auth, async (user) => {
 
 document.getElementById('btn-admin-logout').addEventListener('click', () => {
   signOut(auth).then(() => {
-    window.location.href = '/index.html';
+    window.location.href = '/';
   });
 });
 
@@ -249,7 +249,7 @@ function renderUsers(users) {
     tr.innerHTML = `
       <td>
         <div style="display:flex; align-items:center; gap:8px;">
-          <img src="${user.photoURL || '/logo.png'}" style="width:24px; height:24px; border-radius:50%;">
+          <img src="${user.photoURL || '/logo.png'}" alt="${user.name || 'User'} avatar" style="width:24px; height:24px; border-radius:50%;">
           <strong class="clickable-name" id="user-name-${user.id}">${user.name || 'Unnamed'}</strong>
         </div>
       </td>
@@ -704,7 +704,7 @@ function renderInboxUsers(users) {
     div.style.gap = '10px';
 
     div.innerHTML = `
-      <img src="${user.photoURL || '/logo.png'}" style="width:32px; height:32px; border-radius:50%;">
+      <img src="${user.photoURL || '/logo.png'}" alt="${user.name || 'User'} avatar" style="width:32px; height:32px; border-radius:50%;">
       <div>
         <strong style="display:block;">${user.name || 'Unnamed'}</strong>
         <span style="font-size:12px; color:gray;">${user.email}</span>
@@ -1156,7 +1156,7 @@ async function loadManageIdCards() {
       const statusColor = card.status === 'active' ? 'green' : 'red';
 
       tr.innerHTML = `
-        <td><img src="${card.profile_pic_url}" style="width:40px; height:40px; border-radius:4px; object-fit:cover;"></td>
+        <td><img src="${card.profile_pic_url}" alt="${card.name || 'Member'} ID card photo" style="width:40px; height:40px; border-radius:4px; object-fit:cover;"></td>
         <td><strong>${card.name}</strong></td>
         <td>${card.role}</td>
         <td><a href="/id/${card.unique_id}" target="_blank" style="color:var(--primary);">${card.unique_id}</a></td>

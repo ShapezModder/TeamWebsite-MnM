@@ -5,7 +5,29 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>MnM Admin Portal</title>
   <link rel="icon" type="image/png" href="/logo.png">
-  <meta name="robots" content="noindex, nofollow">
+  <link rel="canonical" href="https://makersneedmore.com/admin">
+  <meta name="description" content="Makers Need More (MnM) administration portal for managing members, teams, open-source submissions, and digital ID credentials.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://makersneedmore.com/admin#webpage",
+        "url": "https://makersneedmore.com/admin",
+        "name": "MnM Admin Portal",
+        "isPartOf": { "@id": "https://makersneedmore.com/#website" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://makersneedmore.com/" },
+          { "@type": "ListItem", "position": 2, "name": "Admin Portal", "item": "https://makersneedmore.com/admin" }
+        ]
+      }
+    ]
+  }
+  </script>
   <style>
     /* Custom canvas cropper */
     #cropper-wrapper {
@@ -408,11 +430,10 @@
     <h2>Loading Admin Portal...</h2>
   </div>
 
-  <!-- Sidebar -->
   <aside class="sidebar">
-    <div class="sidebar-header">
+    <h1 class="sidebar-header" style="margin:0;">
       MnM Admin
-    </div>
+    </h1>
     <nav class="sidebar-nav">
       <a class="nav-item active" data-target="sec-overview">Overview</a>
       <a class="nav-item" data-target="sec-users">Users</a>
@@ -818,7 +839,7 @@
     </div>
     <div class="sidepanel-body" id="sidepanel-body-content">
       <div style="text-align: center; margin-bottom: 20px;">
-        <img id="sp-avatar" src="/logo.png" style="width: 80px; height: 80px; border-radius: 50%; object-fit: cover; margin-bottom: 10px;">
+        <img id="sp-avatar" src="/logo.png" alt="Member avatar" style="width: 80px; height: 80px; border-radius: 50%; object-fit: cover; margin-bottom: 10px;">
         <h2 id="sp-name" style="margin: 0; color: var(--text-main);">Loading...</h2>
         <p id="sp-email" style="margin: 5px 0 0; color: var(--text-muted); font-size: 14px;"></p>
       </div>

@@ -9,7 +9,7 @@ export async function loginWithGoogle() {
   try {
     const result = await signInWithPopup(auth, provider);
     const user = result.user;
-    
+
     // Check if user exists in Firestore
     const userRef = doc(db, 'users', user.uid);
     const userSnap = await getDoc(userRef);
@@ -48,7 +48,7 @@ export async function saveUserProfile(user, phone, location) {
       points: 0,
       createdAt: new Date()
     });
-    
+
     hideOnboardingModal();
     updateUIForLoggedInUser(user);
   } catch (error) {
@@ -116,7 +116,7 @@ export function initAuth() {
 function updateUIForLoggedInUser(user) {
   // If user came via an invite link, automatically redirect them to the dashboard to join the team
   if (sessionStorage.getItem('pendingInvite')) {
-    window.location.href = '/dashboard.html';
+    window.location.href = '/dashboard';
     return;
   }
 
@@ -129,9 +129,9 @@ function updateUIForLoggedInUser(user) {
         <span>${user.displayName.split(' ')[0]}</span>
       </div>
     `;
-    btn.href = "/dashboard.html";
+    btn.href = "/dashboard";
     btn.classList.add('logged-in-btn');
-    
+
     // Swap click listener to redirect to dashboard (remove old listeners)
     const newBtn = btn.cloneNode(true);
     btn.parentNode.replaceChild(newBtn, btn);

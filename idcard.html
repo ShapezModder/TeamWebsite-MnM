@@ -1,23 +1,83 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>MnM — Digital ID</title>
+  <title>MnM — Digital ID Verification &amp; Member Card</title>
+  <link rel="canonical" href="https://makersneedmore.com/idcard">
+  <meta name="robots" content="index, follow">
+  <meta name="description" content="Verify and download official Makers Need More (MnM) member digital ID cards with QR authenticity verification.">
+  <meta property="og:title" content="MnM — Digital ID Verification &amp; Member Card">
+  <meta property="og:description" content="Verify and download official Makers Need More (MnM) member digital ID cards with QR authenticity verification.">
+  <meta property="og:image" content="https://makersneedmore.com/logo.png">
+  <meta property="og:url" content="https://makersneedmore.com/idcard">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="MnM – Makers Need More">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://makersneedmore.com/idcard#webpage",
+        "url": "https://makersneedmore.com/idcard",
+        "name": "MnM — Digital ID Verification & Member Card",
+        "isPartOf": { "@id": "https://makersneedmore.com/#website" },
+        "description": "Verify and download official Makers Need More (MnM) member digital ID cards with QR authenticity verification."
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://makersneedmore.com/" },
+          { "@type": "ListItem", "position": 2, "name": "Digital ID", "item": "https://makersneedmore.com/idcard" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How do I verify an MnM Digital ID card?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Scan the QR code on the digital ID card or enter the member's unique ID number on makersneedmore.com/idcard to confirm active MnM membership and role."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
   <link rel="stylesheet" href="/idcard.css">
   <link rel="icon" type="image/png" href="/logo.png">
-  <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
-    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
   <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
 </head>
-
 <body>
-  <div id="loader" class="loader">
+  <div id="loader" class="loader" style="display: none;">
     <div class="loader-ring"></div>
   </div>
+  <main id="lookup-screen" class="page" style="max-width:520px;">
+    <div class="info-card">
+      <nav aria-label="Breadcrumb" style="display:flex;gap:8px;font-size:0.8rem;color:#64748b;margin-bottom:14px;">
+        <a href="/" style="color:#0f172a;text-decoration:none;font-weight:500;">Home</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">Digital ID</span>
+      </nav>
+      <h1 style="font-size:1.6rem;font-weight:800;margin-bottom:8px;color:#0f172a;">MnM Digital ID Verification</h1>
+      <p style="font-size:0.95rem;color:#64748b;margin-bottom:20px;line-height:1.5;">Enter a member ID number (for example, 0001) to verify authenticity or download an official Makers Need More digital ID card.</p>
+      <form id="id-lookup-form" style="display:flex;gap:10px;margin-bottom:18px;flex-wrap:wrap;">
+        <input type="text" id="id-lookup-input" placeholder="Enter Member ID (e.g. 0001)" required style="flex:1;min-width:180px;padding:11px 14px;border:1px solid #cbd5e1;border-radius:8px;font-size:0.95rem;color:#0f172a;">
+        <button type="submit" class="btn-main" style="flex:0 0 auto;padding:11px 20px;">Verify ID</button>
+      </form>
+      <div style="display:flex;flex-wrap:wrap;gap:14px;font-size:0.85rem;color:#64748b;border-top:1px solid #e5e7eb;padding-top:14px;">
+        <a href="/" style="color:#0f172a;text-decoration:underline;">Home</a>
+        <a href="/careers" style="color:#0f172a;text-decoration:underline;">Apply as Intern / Ambassador</a>
+        <a href="/contribute" style="color:#0f172a;text-decoration:underline;">Contribute</a>
+      </div>
+    </div>
+  </main>
   <div id="content" class="page" style="display: none;">
     <div class="layout">
       <div class="panel-left">
@@ -71,7 +131,7 @@
               <div class="card-center">
                 <div class="avatar-wrapper">
                   <div class="avatar-glow"></div>
-                  <img src="/logo.png" alt="Profile" class="avatar-img" id="card-photo" crossorigin="anonymous">
+                  <img src="/logo.png" alt="Member profile photo" class="avatar-img" id="card-photo" crossorigin="anonymous">
                 </div>
                 <div class="card-identity">
                   <h2 class="card-fullname" id="card-name">Name</h2>
@@ -110,8 +170,8 @@
     <div class="error-icon">⚠</div>
     <h2>Card Not Found</h2>
     <p>This ID card doesn't exist or has been revoked.</p>
+    <p style="margin-top:16px;"><a href="/idcard" style="color:#0f172a;font-weight:600;text-decoration:underline;">Verify Another ID</a></p>
   </div>
   <script type="module" src="/idcard.js"></script>
 </body>
-
 </html>

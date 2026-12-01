@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 
 <head>
@@ -22,22 +22,65 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Catalyst 2026",
-    "description": "MnM's flagship solo coding hackathon open to students and developers worldwide.",
-    "url": "https://makersneedmore.com/catalyst",
-    "image": "https://makersneedmore.com/catalyst/catalyst_square_logo_with_bg.png",
-    "organizer": {
-      "@type": "Organization",
-      "name": "Makers Need More (MnM)",
-      "url": "https://makersneedmore.com"
-    },
-    "eventStatus": "https://schema.org/EventScheduled",
-    "eventAttendanceMode": "https://schema.org/OnlineEventAttendanceMode",
-    "location": {
-      "@type": "VirtualLocation",
-      "url": "https://makersneedmore.com/catalyst"
-    }
+    "@graph": [
+      {
+        "@type": "Event",
+        "name": "Catalyst 2026",
+        "description": "MnM's flagship solo coding hackathon open to students and developers worldwide.",
+        "url": "https://makersneedmore.com/catalyst",
+        "image": "https://makersneedmore.com/catalyst/catalyst_square_logo_with_bg.png",
+        "startDate": "2026-11-15T09:00:00+05:30",
+        "endDate": "2026-11-15T20:00:00+05:30",
+        "organizer": {
+          "@type": "Organization",
+          "name": "Makers Need More (MnM)",
+          "url": "https://makersneedmore.com"
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OnlineEventAttendanceMode",
+        "location": {
+          "@type": "VirtualLocation",
+          "url": "https://makersneedmore.com/catalyst"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://makersneedmore.com/" },
+          { "@type": "ListItem", "position": 2, "name": "Competitions", "item": "https://makersneedmore.com/competitions" },
+          { "@type": "ListItem", "position": 3, "name": "Catalyst 2026", "item": "https://makersneedmore.com/catalyst" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is Catalyst 2026 by MnM?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Catalyst 2026 is a solo-participation AI-assisted coding hackathon organized by Makers Need More (MnM) and PromptWars on 15 November 2026."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What prizes and perks do Catalyst 2026 participants receive?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Catalyst features a ₹15K–₹50K cash prize pool, $1,000 Adaption AI credits for winners, $500 Adaption AI credits for every participant, free .xyz domains for the top 150 submissions, verified participation certificates, and winner swag."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I confirm and verify my Catalyst registration or certificate?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Participants confirm their Hack2skill and Adaption registration at makersneedmore.com/confirmcatalyst, verify their roster status at makersneedmore.com/verifycatalyst, ask questions on makersneedmore.com/catalystassistance, and verify certificates at makersneedmore.com/verifycertificate."
+            }
+          }
+        ]
+      }
+    ]
   }
   </script>
   <link rel="icon" type="image/png" href="/catalyst/catalyst_square_logo_with_bg.png">
@@ -63,7 +106,7 @@
   <!-- Navigation -->
   <nav class="cat-nav">
     <div class="cat-container cat-nav-inner">
-      <a href="/catalyst.html" class="cat-brand" style="gap: 8px;">
+      <a href="/catalyst" class="cat-brand" style="gap: 8px;">
         <img src="/catalyst/catalyst_square_logo_with_bg.png" alt="MnM" class="cat-brand-img">
         <img src="/catalyst/catalyst_complete_logo.png" alt="Catalyst" style="height: 24px; width: auto; filter: brightness(0) invert(1);">
       </a>
@@ -80,9 +123,15 @@
     </div>
   </nav>
 
-  <!-- Hero Section -->
   <header class="cat-hero" id="hero">
     <div class="cat-container cat-hero-content">
+      <nav aria-label="Breadcrumb" style="font-family:var(--font-body);font-size:0.82rem;color:rgba(255,255,255,0.62);display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-bottom:14px;">
+        <a href="/" style="color:rgba(255,255,255,0.85);text-decoration:none;">Home</a>
+        <span aria-hidden="true">/</span>
+        <a href="/competitions" style="color:rgba(255,255,255,0.85);text-decoration:none;">Competitions</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page" style="color:#00d2ff;">Catalyst 2026</span>
+      </nav>
       <img src="/catalyst/BuildwithAI_Black_BG.png" alt="Build with AI" class="cat-hero-buildwithai-top">
       <img src="/catalyst/catalyst_complete_logo.png" alt="CATALYST" class="cat-hero-logo">
       <h1 class="cat-hero-title">
@@ -479,8 +528,14 @@
           <span>Catalyst 2026</span>
         </div>
         <div class="cat-footer-links">
-          <a href="/competitions.html">All Competitions</a>
-          <a href="/about.html">About MnM</a>
+          <a href="/">Home</a>
+          <a href="/competitions">All Competitions</a>
+          <a href="/confirmcatalyst">Confirm Registration</a>
+          <a href="/verifycatalyst">Verify Registration</a>
+          <a href="/catalystassistance">AI Assistant</a>
+          <a href="/verifycertificate">Verify Certificate</a>
+          <a href="/eternaluniversity">Eternal University</a>
+          <a href="/about">About MnM</a>
         </div>
       </div>
       <div style="margin-top: 24px; text-align: center; color: var(--text-muted); font-size: 0.75rem; border-top: 1px solid rgba(255,255,255,0.05); padding-top: 16px;">

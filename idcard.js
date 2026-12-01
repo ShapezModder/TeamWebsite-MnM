@@ -1,11 +1,30 @@
 import { supabase } from './supabase.js';
 document.addEventListener('DOMContentLoaded', async () => {
-  const pathParts = window.location.pathname.split('/').filter(Boolean);
-  const uniqueId = pathParts[pathParts.length - 1];
+  const params = new URLSearchParams(window.location.search);
+  const pathMatch = window.location.pathname.match(/^\/id\/([^/?#]+)/i);
+  const uniqueId = params.get('id') || (pathMatch && pathMatch[1] ? decodeURIComponent(pathMatch[1]) : '');
   const loader = document.getElementById('loader');
+  const lookupScreen = document.getElementById('lookup-screen');
   const content = document.getElementById('content');
   const errorScreen = document.getElementById('error-screen');
-  if (!uniqueId || !supabase) {
+  const lookupForm = document.getElementById('id-lookup-form');
+  if (lookupForm) {
+    lookupForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const inputVal = (document.getElementById('id-lookup-input')?.value || '').trim();
+      if (inputVal) {
+        window.location.href = `/id/${encodeURIComponent(inputVal)}`;
+      }
+    });
+  }
+  if (!uniqueId) {
+    if (loader) loader.style.display = 'none';
+    if (lookupScreen) lookupScreen.style.display = 'block';
+    return;
+  }
+  if (lookupScreen) lookupScreen.style.display = 'none';
+  if (loader) loader.style.display = 'flex';
+  if (!supabase) {
     loader.style.display = 'none';
     errorScreen.style.display = 'block';
     return;

@@ -30,13 +30,13 @@ onAuthStateChanged(auth, async (user) => {
       sessionStorage.setItem('pendingInvite', invite);
     }
     // Not logged in, redirect to home
-    window.location.href = '/index.html';
+    window.location.href = '/';
   }
 });
 
 document.getElementById('btn-logout').addEventListener('click', () => {
   signOut(auth).then(() => {
-    window.location.href = '/index.html';
+    window.location.href = '/';
   });
 });
 
@@ -162,7 +162,7 @@ async function handleTeamFlow(teamId) {
       return;
     } else {
       // User declined, clean up URL and show no-team state
-      window.history.replaceState({}, document.title, "/dashboard.html");
+      window.history.replaceState({}, document.title, "/dashboard");
     }
   }
 
@@ -200,7 +200,7 @@ async function handleTeamFlow(teamId) {
           }
 
           row.innerHTML = `
-            <img src="${mData.photoURL || '/logo.png'}" style="width:28px; height:28px; border-radius:50%; flex-shrink:0;">
+            <img src="${mData.photoURL || '/logo.png'}" alt="${mData.name || 'Team member'} avatar" style="width:28px; height:28px; border-radius:50%; flex-shrink:0;">
             <span style="font-size:14px; color:var(--white);">${mData.name || mData.email || 'Unknown'}</span>
             ${uid === teamData.leaderId ? '<span style="font-size:11px; color:var(--lime); margin-left:4px;">👑 Leader</span>' : ''}
             ${removeBtn}
@@ -233,7 +233,7 @@ async function handleTeamFlow(teamId) {
 
       // --- Copy Invite Link ---
       document.getElementById('btn-copy-invite').onclick = () => {
-        const inviteUrl = `${window.location.origin}/dashboard.html?invite=${teamId}`;
+        const inviteUrl = `${window.location.origin}/dashboard?invite=${teamId}`;
         navigator.clipboard.writeText(inviteUrl);
         document.getElementById('btn-copy-invite').textContent = '✅ Copied!';
         setTimeout(() => { document.getElementById('btn-copy-invite').textContent = '📋 Copy Invite Link'; }, 2000);
@@ -297,16 +297,16 @@ async function joinTeam(teamId) {
       await updateDoc(doc(db, 'users', currentUser.uid), { teamId: teamId });
       
       // Clean up URL
-      window.history.replaceState({}, document.title, "/dashboard.html");
+      window.history.replaceState({}, document.title, "/dashboard");
       await handleTeamFlow(teamId);
     } else {
       alert("Invalid invite link. This team no longer exists.");
-      window.history.replaceState({}, document.title, "/dashboard.html");
+      window.history.replaceState({}, document.title, "/dashboard");
     }
   } catch (e) {
     console.error('Error joining team:', e);
     alert(`Failed to join team: ${e.message}. You may not have permission — please contact an admin.`);
-    window.history.replaceState({}, document.title, "/dashboard.html");
+    window.history.replaceState({}, document.title, "/dashboard");
   }
 }
 
@@ -582,7 +582,7 @@ document.getElementById('user-search-input').addEventListener('input', async (e)
       const card = document.createElement('div');
       card.className = 'search-result-card';
       card.innerHTML = `
-        <img src="${data.photoURL || '/logo.png'}" class="chat-avatar">
+        <img src="${data.photoURL || '/logo.png'}" alt="${data.name || 'User'} avatar" class="chat-avatar">
         <div class="chat-details">
           <h4>${data.name}</h4>
           <p>${data.email}</p>
@@ -654,7 +654,7 @@ async function loadRecentChats() {
         card.className = 'dash-card';
         card.style.cssText = 'padding: 12px; margin-bottom: 8px; cursor: pointer; display: flex; align-items: center; gap: 12px; transition: 0.2s;';
         card.innerHTML = `
-          <img src="${otherUser.photoURL || '/logo.png'}" style="width: 40px; height: 40px; border-radius: 50%; object-fit: cover;">
+          <img src="${otherUser.photoURL || '/logo.png'}" alt="${otherUser.name || 'Member'} avatar" style="width: 40px; height: 40px; border-radius: 50%; object-fit: cover;">
           <div style="flex: 1; overflow: hidden;">
             <h4 style="margin: 0 0 4px; color: var(--white);">${otherUser.name}</h4>
             <p style="margin: 0; color: var(--slate); font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">${chat.text}</p>

@@ -1287,7 +1287,7 @@ function initCompPageAnimations() {
           duration: 0.7,
           ease: 'expo.inOut',
           onComplete: () => {
-            window.location.href = 'index.html';
+            window.location.href = '/';
           }
         });
       });
@@ -1309,7 +1309,7 @@ function initCompPageAnimations() {
       if (items.length) {
         gsap.fromTo(items, { x: -80, opacity: 0 }, { x: 0, opacity: 1, duration: 0.7, stagger: 0.1, ease: 'expo.out', delay: 0.25 });
       }
-      history.pushState({ compDrawer: true }, '', 'competitions.html');
+      history.pushState({ compDrawer: true }, '', '/competitions');
     }
     function closeDrawer(updateHistory = true) {
       if (!isOpen) return;
@@ -1325,7 +1325,7 @@ function initCompPageAnimations() {
         }
       });
       if (updateHistory && history.state && history.state.compDrawer) {
-        history.pushState(null, '', 'index.html');
+        history.pushState(null, '', '/');
       }
     }
     if (closeBtn) {
@@ -1344,7 +1344,7 @@ function initCompPageAnimations() {
         closeDrawer(false);
       }
     });
-    const compLinks = document.querySelectorAll('a[href="competitions.html"], a[data-section="competitions"]');
+    const compLinks = document.querySelectorAll('a[href="/competitions"], a[href="competitions.html"], a[data-section="competitions"]');
     compLinks.forEach(link => {
       link.addEventListener('click', (e) => {
         e.preventDefault();
@@ -1499,8 +1499,7 @@ function openCompetitionModal(comp) {
     // Check auth
     import('./firebase.js').then(({ auth }) => {
       if (auth.currentUser) {
-        // Go to dashboard competitions tab
-        window.location.href = `/dashboard.html?tab=hackathons&comp=${comp._id}`;
+        window.location.href = `/dashboard?tab=hackathons&comp=${comp._id}`;
       } else {
         // Not logged in
         alert("Please login first to register for this hackathon.");

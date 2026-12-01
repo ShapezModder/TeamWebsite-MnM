@@ -1,23 +1,66 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Competitions – MnM | Open Source Hackathons & Challenges</title>
+  <title>Competitions – MnM | Open Source Hackathons &amp; Challenges</title>
   <link rel="icon" type="image/png" href="/logo.png">
-  <link rel="canonical" href="https://makersneedmore.com/competitions.html">
+  <link rel="canonical" href="https://makersneedmore.com/competitions">
   <meta name="robots" content="index, follow">
-  <meta name="description" content="View ongoing competitions, build teams, and compete with the best in the MnM community to build open-source solutions.">
-  <meta property="og:title" content="Competitions – MnM | Open Source Hackathons & Challenges">
-  <meta property="og:description" content="View ongoing competitions, build teams, and compete with the best in the MnM community to build open-source solutions.">
+  <meta name="description" content="Explore Makers Need More (MnM) student hackathons including Catalyst, Morrow 1.0, ORBIX, and Manitya. Build real software, collaborate, and compete.">
+  <meta property="og:title" content="Competitions – MnM | Open Source Hackathons &amp; Challenges">
+  <meta property="og:description" content="Explore Makers Need More (MnM) student hackathons including Catalyst, Morrow 1.0, ORBIX, and Manitya. Build real software, collaborate, and compete.">
   <meta property="og:image" content="https://makersneedmore.com/logo.png">
-  <meta property="og:url" content="https://makersneedmore.com/competitions.html">
+  <meta property="og:url" content="https://makersneedmore.com/competitions">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="MnM – Makers Need More">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Competitions – MnM | Open Source Hackathons & Challenges">
-  <meta name="twitter:description" content="View ongoing competitions, build teams, and compete with the best in the MnM community to build open-source solutions.">
+  <meta name="twitter:title" content="Competitions – MnM | Open Source Hackathons &amp; Challenges">
+  <meta name="twitter:description" content="Explore Makers Need More (MnM) student hackathons including Catalyst, Morrow 1.0, ORBIX, and Manitya. Build real software, collaborate, and compete.">
   <meta name="twitter:image" content="https://makersneedmore.com/logo.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "CollectionPage",
+        "@id": "https://makersneedmore.com/competitions#webpage",
+        "url": "https://makersneedmore.com/competitions",
+        "name": "Competitions – MnM | Open Source Hackathons & Challenges",
+        "isPartOf": { "@id": "https://makersneedmore.com/#website" },
+        "description": "Explore Makers Need More (MnM) student hackathons including Catalyst, Morrow 1.0, ORBIX, and Manitya. Build real software, collaborate, and compete."
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://makersneedmore.com/" },
+          { "@type": "ListItem", "position": 2, "name": "Competitions", "item": "https://makersneedmore.com/competitions" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What hackathons does Makers Need More (MnM) host?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "MnM hosts student hackathons and coding sprints including Morrow 1.0 (open-source team hackathon), Catalyst (solo AI-assisted coding hackathon), ORBIX (48-hour global open innovation hackathon), and the upcoming Manitya showcase."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do MnM competitions cost anything to enter?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. All Makers Need More competitions are 100% free for students and developers worldwide."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
   <link rel="preconnect" href="https://api.fontshare.com">
   <link href="https://api.fontshare.com/v2/css?f[]=clash-display@400,500,600,700&f[]=satoshi@400,500&f[]=commit-mono@400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
@@ -29,13 +72,13 @@
     <div class="comp-red-backdrop is-standalone" id="comp-red-backdrop">
       <div class="comp-red-container">
         <header class="comp-red-header">
-          <a href="index.html" class="comp-red-brand">
+          <a href="/" class="comp-red-brand">
             <span class="navbar-logo" style="background:#000;">
               <img src="/logo.png" alt="MnM logo" class="navbar-logo-img">
             </span>
-            <span class="comp-red-title">// MnM · Competitions</span>
+            <h1 class="comp-red-title">// MnM · Competitions</h1>
           </a>
-          <a href="index.html" class="comp-red-close magnetic" id="comp-red-close" aria-label="Back to Home" data-cursor="Close">
+          <a href="/" class="comp-red-close magnetic" id="comp-red-close" aria-label="Back to Home" data-cursor="Close">
             <span>Close</span>
             <div class="comp-close-icon">
               <span class="close-bar bar-1"></span>
@@ -43,10 +86,15 @@
             </div>
           </a>
         </header>
-        <nav class="comp-red-nav">
+        <nav aria-label="Breadcrumb" style="font-family:'Commit Mono',monospace;font-size:12px;letter-spacing:0.06em;color:rgba(0,0,0,0.72);display:flex;align-items:center;gap:8px;margin-bottom:8px;">
+          <a href="/" style="color:#000;text-decoration:none;font-weight:600;">Home</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Competitions</span>
+        </nav>
+        <nav class="comp-red-nav" aria-label="Competitions directory">
           <ul class="comp-red-list" id="comp-red-list">
             <li class="comp-red-item">
-              <a href="morrow.html" class="comp-red-link" data-video="video-morrow">
+              <a href="/morrow" class="comp-red-link" data-video="video-morrow">
                 <span class="comp-arrow-box">
                   <svg viewBox="0 0 101 57" aria-hidden="true">
                     <path d="M33 34H0V24h81.429L66 7.884 73.548 0l19.877 20.763.027-.029L101 28.618 73.829 57l-7.548-7.884L80.753 34H33z" fill="#000" fill-rule="evenodd"/>
@@ -56,7 +104,7 @@
               </a>
             </li>
             <li class="comp-red-item">
-              <a href="catalyst.html" class="comp-red-link" data-video="video-catalyst">
+              <a href="/catalyst" class="comp-red-link" data-video="video-catalyst">
                 <span class="comp-arrow-box">
                   <svg viewBox="0 0 101 57" aria-hidden="true">
                     <path d="M33 34H0V24h81.429L66 7.884 73.548 0l19.877 20.763.027-.029L101 28.618 73.829 57l-7.548-7.884L80.753 34H33z" fill="#000" fill-rule="evenodd"/>
@@ -66,13 +114,23 @@
               </a>
             </li>
             <li class="comp-red-item">
-              <a href="orbix.html" class="comp-red-link" data-video="video-orbix">
+              <a href="/orbix" class="comp-red-link" data-video="video-orbix">
                 <span class="comp-arrow-box">
                   <svg viewBox="0 0 101 57" aria-hidden="true">
                     <path d="M33 34H0V24h81.429L66 7.884 73.548 0l19.877 20.763.027-.029L101 28.618 73.829 57l-7.548-7.884L80.753 34H33z" fill="#000" fill-rule="evenodd"/>
                   </svg>
                 </span>
                 <span class="comp-name">ORBIX</span>
+              </a>
+            </li>
+            <li class="comp-red-item">
+              <a href="/manitya" class="comp-red-link">
+                <span class="comp-arrow-box">
+                  <svg viewBox="0 0 101 57" aria-hidden="true">
+                    <path d="M33 34H0V24h81.429L66 7.884 73.548 0l19.877 20.763.027-.029L101 28.618 73.829 57l-7.548-7.884L80.753 34H33z" fill="#000" fill-rule="evenodd"/>
+                  </svg>
+                </span>
+                <span class="comp-name">Manitya</span>
               </a>
             </li>
           </ul>
@@ -83,6 +141,8 @@
             <span class="comp-footer-copy">© MnM 2026</span>
           </div>
           <div class="comp-footer-right">
+            <a href="/verifycertificate" class="comp-footer-social">Verify Certificate</a>
+            <a href="/catalystassistance" class="comp-footer-social">Catalyst AI</a>
             <a href="https://github.com/MakersNeedMore-MnM" target="_blank" rel="noopener" class="comp-footer-social">GitHub</a>
             <a href="https://www.linkedin.com/company/makersneedmore" target="_blank" rel="noopener" class="comp-footer-social">LinkedIn</a>
           </div>
