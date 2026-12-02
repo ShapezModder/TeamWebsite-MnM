@@ -70,6 +70,11 @@
       "permanent": true
     },
     {
+      "source": "/certificates/orbix2026",
+      "destination": "/verifyorbix",
+      "permanent": true
+    },
+    {
       "source": "/id",
       "destination": "/idcard",
       "permanent": true
@@ -79,6 +84,10 @@
     {
       "source": "/certificates/catalyst2026/:slug",
       "destination": "/verifycertificate.html?slug=:slug"
+    },
+    {
+      "source": "/certificates/orbix2026/:slug",
+      "destination": "/verifyorbix.html?slug=:slug"
     },
     {
       "source": "/id/:id",

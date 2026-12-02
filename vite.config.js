@@ -11,6 +11,7 @@ const cleanRoutes = {
   '/morrow': 'morrow.html',
   '/catalyst': 'catalyst.html',
   '/verifycertificate': 'verifycertificate.html',
+  '/verifyorbix': 'verifyorbix.html',
   '/manitya': 'manitya.html',
   '/orbix': 'orbix.html',
   '/orbixclaim': 'orbixclaim.html',
@@ -30,6 +31,7 @@ const redirectRoutes = {
   '/round2': '/round2morrow',
   '/certificates': '/verifycertificate',
   '/certificates/catalyst2026': '/verifycertificate',
+  '/certificates/orbix2026': '/verifyorbix',
   '/id': '/idcard'
 };
 export default defineConfig({
@@ -54,6 +56,12 @@ export default defineConfig({
           }
           if (urlPath.startsWith('/certificates/catalyst2026/')) {
             const pagePath = resolve(__dirname, 'verifycertificate.html');
+            res.setHeader('Content-Type', 'text/html');
+            res.end(readFileSync(pagePath, 'utf-8'));
+            return;
+          }
+          if (urlPath.startsWith('/certificates/orbix2026/')) {
+            const pagePath = resolve(__dirname, 'verifyorbix.html');
             res.setHeader('Content-Type', 'text/html');
             res.end(readFileSync(pagePath, 'utf-8'));
             return;
@@ -96,6 +104,7 @@ export default defineConfig({
         orbix: './orbix.html',
         orbixclaim: './orbixclaim.html',
         verifycertificate: './verifycertificate.html',
+        verifyorbix: './verifyorbix.html',
         notFound: './404.html'
       }
     }
