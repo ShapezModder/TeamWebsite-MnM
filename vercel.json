@@ -83,15 +83,15 @@
   "rewrites": [
     {
       "source": "/certificates/catalyst2026/:slug",
-      "destination": "/verifycertificate.html?slug=:slug"
+      "destination": "/verifycertificate?slug=:slug"
     },
     {
       "source": "/certificates/orbix2026/:slug",
-      "destination": "/verifyorbix.html?slug=:slug"
+      "destination": "/verifyorbix?slug=:slug"
     },
     {
       "source": "/id/:id",
-      "destination": "/idcard.html"
+      "destination": "/idcard"
     }
   ],
   "functions": {
