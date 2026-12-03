@@ -27,7 +27,7 @@
         "url": "https://makersneedmore.com/verifyorbix",
         "name": "Verify Certificate | ORBIX 2026 – Makers Need More",
         "isPartOf": { "@id": "https://makersneedmore.com/#website" },
-        "description": "Verify your ORBIX 2026 participation certificate issued by Makers Need More (MnM). Enter your participant name or scan the QR code to confirm authenticity."
+        "description": "Verify your ORBIX 2026 participation and finalist achievement certificates issued by Makers Need More (MnM). Enter your participant name or scan the QR code to confirm authenticity."
       },
       {
         "@type": "BreadcrumbList",
@@ -302,6 +302,18 @@
       align-items: center;
       justify-content: center;
       flex-shrink: 0;
+      background: #f1f5f9;
+      color: #64748b;
+    }
+    .cert-icon.winner {
+      background: #fef3c7;
+      color: #b45309;
+    }
+    .cert-icon.runner {
+      background: #dbeafe;
+      color: #2563eb;
+    }
+    .cert-icon.finalist {
       background: #fff7ed;
       color: #ea580c;
     }
@@ -434,7 +446,7 @@
       </form>
       <div id="lookup-results" class="lookup-results"></div>
       <div class="lookup-meta">
-        <p>Official verification registry for verified ORBIX 2026 Global Open Innovation Hackathon participants.</p>
+        <p>Official verification registry for ORBIX 2026 Participation and Jury Round Finalist &amp; Winner certificates.</p>
         <div class="lookup-links">
           <a href="/orbix">ORBIX 2026</a>
           <a href="/orbixclaim">Claim Adaption Credits</a>
@@ -450,9 +462,9 @@
       <h2 id="name" class="person-name"></h2>
       <div class="verified-badge">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
-        Verified Participant
+        <span id="verified-badge-text">Verified Participant</span>
       </div>
-      <div class="certs-label">Certificate Issued</div>
+      <div id="certs-label" class="certs-label">Certificate Issued</div>
       <div id="certs" class="cert-list"></div>
       <p class="event-label">Event: <span>ORBIX 2026 · 48-Hour Global Open Innovation Hackathon · 21 – 23 November 2026</span></p>
       <div class="found-footer">
@@ -512,7 +524,8 @@
           var right = document.createElement('span');
           right.style.color = '#64748b';
           right.style.fontSize = '12px';
-          right.textContent = 'View Certificate →';
+          var entryCerts = allData[key].certificates || [];
+          right.textContent = entryCerts.length > 1 ? 'View Certificates (' + entryCerts.length + ') →' : 'View Certificate →';
           item.appendChild(left);
           item.appendChild(right);
           resultsEl.appendChild(item);
@@ -570,26 +583,68 @@
           }
           document.getElementById('name').textContent = person.name;
           document.title = person.name + ' — Certificate Verification | ORBIX 2026';
+          var badgeTextEl = document.getElementById('verified-badge-text');
+          var certsLabelEl = document.getElementById('certs-label');
+          var certsList = person.certificates || ['participation'];
+          var hasAchievement = certsList.indexOf('achievement') !== -1;
+          if (badgeTextEl) {
+            if (hasAchievement && person.position) {
+              badgeTextEl.textContent = person.position <= 3 ? 'Verified Winner & Participant' : 'Verified Finalist & Participant';
+            } else {
+              badgeTextEl.textContent = 'Verified Participant';
+            }
+          }
+          if (certsLabelEl) {
+            certsLabelEl.textContent = certsList.length > 1 ? 'Certificates Issued' : 'Certificate Issued';
+          }
           var certsEl = document.getElementById('certs');
           certsEl.innerHTML = '';
-          var el = document.createElement('div');
-          el.className = 'cert-item';
-          var iconWrap = document.createElement('div');
-          iconWrap.className = 'cert-icon';
-          iconWrap.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg>';
-          var infoWrap = document.createElement('div');
-          infoWrap.className = 'cert-info';
-          var titleEl = document.createElement('div');
-          titleEl.className = 'cert-title';
-          titleEl.textContent = 'Certificate of Participation';
-          var subEl = document.createElement('div');
-          subEl.className = 'cert-sub';
-          subEl.textContent = 'ORBIX 2026 · 48-Hour Global Open Innovation Hackathon · Makers Need More (MnM)';
-          infoWrap.appendChild(titleEl);
-          infoWrap.appendChild(subEl);
-          el.appendChild(iconWrap);
-          el.appendChild(infoWrap);
-          certsEl.appendChild(el);
+          if (certsList.indexOf('participation') !== -1) {
+            var partEl = document.createElement('div');
+            partEl.className = 'cert-item';
+            var partIcon = document.createElement('div');
+            partIcon.className = 'cert-icon';
+            partIcon.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg>';
+            var partInfo = document.createElement('div');
+            partInfo.className = 'cert-info';
+            var partTitle = document.createElement('div');
+            partTitle.className = 'cert-title';
+            partTitle.textContent = 'Certificate of Participation';
+            var partSub = document.createElement('div');
+            partSub.className = 'cert-sub';
+            partSub.textContent = 'ORBIX 2026 · 48-Hour Global Open Innovation Hackathon · Makers Need More (MnM)';
+            partInfo.appendChild(partTitle);
+            partInfo.appendChild(partSub);
+            partEl.appendChild(partIcon);
+            partEl.appendChild(partInfo);
+            certsEl.appendChild(partEl);
+          }
+          if (hasAchievement) {
+            var achEl = document.createElement('div');
+            achEl.className = 'cert-item';
+            var achIcon = document.createElement('div');
+            var pos = Number(person.position) || 0;
+            var cls = pos === 1 ? 'winner' : (pos === 2 || pos === 3 ? 'runner' : 'finalist');
+            achIcon.className = 'cert-icon ' + cls;
+            if (pos >= 1 && pos <= 3) {
+              achIcon.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 010-5H6"/><path d="M18 9h1.5a2.5 2.5 0 000-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 1012 0V2z"/></svg>';
+            } else {
+              achIcon.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg>';
+            }
+            var achInfo = document.createElement('div');
+            achInfo.className = 'cert-info';
+            var achTitle = document.createElement('div');
+            achTitle.className = 'cert-title';
+            achTitle.textContent = 'Certificate of Achievement — ' + (person.award || 'Finalist');
+            var achSub = document.createElement('div');
+            achSub.className = 'cert-sub';
+            achSub.textContent = (pos ? 'Position #' + pos + ' · ' : '') + 'Jury Round Finalist · ORBIX 2026';
+            achInfo.appendChild(achTitle);
+            achInfo.appendChild(achSub);
+            achEl.appendChild(achIcon);
+            achEl.appendChild(achInfo);
+            certsEl.appendChild(achEl);
+          }
           show('found');
         })
         .catch(function () {
